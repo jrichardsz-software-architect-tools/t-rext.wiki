@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/39551635/how-to-run-one-request-from-another-using-pre-request-script-in-postman
