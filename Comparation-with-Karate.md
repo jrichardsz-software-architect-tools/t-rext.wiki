@@ -7,7 +7,7 @@
 
 **T-Rext version**
 
-```
+<pre>
 Feature: Cat Api
 Lorem ipsum dolor sit amet
 
@@ -33,4 +33,4 @@ headers
 header Content-type = application/json
 asserts
 assertThat ${status} isEqualTo 200
-```
+</pre>
